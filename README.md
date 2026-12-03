@@ -3,6 +3,8 @@
 **An optics bench puzzle game by Jalapeño Seed Productions.**
 Mount mirrors, lenses, prisms, fibers and stranger glass on an optical breadboard, and steer real ray-traced light into every photocell.
 
+**[Play Beamwright](https://jalapenoseed.github.io/beamwright/) · [Build a bench](#bench-maker) · [Explore the source](#project-layout)**
+
 ![Beamwright title screen: the name written in light above a lens and prism splitting a beam into a spectrum](docs/title.jpg)
 
 ![Bench 14, Grand Bench: a beam split twice, folded by mirrors and focused by a convex lens into a pinhole cell](docs/bench.jpg)
@@ -10,7 +12,6 @@ Mount mirrors, lenses, prisms, fibers and stranger glass on an optical breadboar
 ## Play
 
 Open `dist/index.html` in any modern browser. It is one self-contained file with no install and no server.
-It is also playable at `https://jalapenoseed.github.io/beamwright/`.
 
 - **Drag** a part from the rack onto any free hole on the bench, or tap a part and then tap a hole.
 - **Tap** a mounted part to select it, and tap again to turn it 15°. You can also drag the knob on its degree ring, use the mouse wheel, or press `Q` / `E`.
